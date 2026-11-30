@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "id": "homecoming-2026",
+      "name": "Attempt Great Things Conference 2026 | Homecoming",
+      "kind": "playlist",
+      "url": "https://www.youtube.com/playlist?list=PLZypzvv05hxE",
+      "destination": "Messages/YouTube/FaithDigitalNetwork/Attempt Great Things Conference 2026",
+      "channel": "FaithDigital Network",
+      "series": "Homecoming 2026"
+    },
+    {
+      "id": "dag-heward-mills-camps",
+      "name": "Dag Heward-Mills Camps",
+      "kind": "channel",
+      "url": "https://www.youtube.com/@DagHewardMillscamps/videos",
+      "destination": "Messages/YouTube/DagHewardMillscamps",
+      "channel": "DagHewardMillscamps",
+      "scan_limit": 50
+    }
+  ]
+}
