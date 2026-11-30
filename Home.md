@@ -4,7 +4,7 @@ The collected ministry of Dag Heward-Mills — messages and books — as one sea
 
 ## Sections
 
-- **Messages/** — 6,730 transcribed messages, organized by platform and channel (YouTube, Rumble, Bitchute, Odysee). Each note's frontmatter carries the channel, video ID and a direct link to the source video.
+- **Messages/** — 6,746 transcribed messages, organized by platform and channel (YouTube, Rumble, Bitchute, Odysee). Each note's frontmatter carries the channel, video ID and a direct link to the source video.
 - **FLOW/** — Flow Church Services and Flow Prayer Meetings (its own category; still being transcribed).
 - **Books/** — 133 books converted to markdown, one folder per book, one note per chapter.
 - **Topics/** — topic hub pages (anointing, loyalty, church growth, prayer, wealth, marriage…) linking related messages and book chapters together.
