@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DHMM Archive Catalog</title>
+<meta name="description" content="Coverage of the Dag Heward-Mills audio, video, and transcript archive.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="shell mast"><a href="./" class="brand"><span class="mark" aria-hidden="true">▥</span> DHMM Archive</a><nav aria-label="Dashboard"><a href="#overview">Overview</a><a href="#events">Events</a><a href="#catalog">Catalog</a><a href="#sources">Sources</a></nav></div></header>
+<main class="shell" id="overview">
+<section class="hero"><p class="eyebrow">Archive coverage</p><h1>Catalog Project</h1><p>Audio, video, and transcripts across The Field and the public archive.</p><span id="updated" class="date" role="status">Loading catalog…</span></section>
+<section class="metrics" id="metrics" aria-label="Coverage totals"></section>
+<section class="panel" aria-labelledby="collections-title"><div class="section-head"><div><h2 id="collections-title">Collections</h2><p>Coverage across indexed listings</p></div></div><div class="scroll"><table><thead><tr><th>Collection</th><th>Public audio</th><th>Public video</th><th>Field files</th><th>Matched</th><th>No match</th></tr></thead><tbody id="collections"></tbody></table></div></section>
+<section class="panel" id="events"><div class="section-head"><div><h2>Camps and conferences</h2><p>Browse identified events and their indexed recordings.</p></div><label class="event-filter"><span>Find an event</span><input id="event-search" type="search" placeholder="Camp or conference title"></label></div><div class="scroll"><table><thead><tr><th>Event</th><th>Audio</th><th>Video</th><th>Matched</th><th>Review</th><th>Missing</th><th>No match</th></tr></thead><tbody id="event-rows"></tbody></table></div><div class="pagination"><span id="event-count" aria-live="polite"></span><button id="more-events" type="button">Show more</button></div></section>
+<section class="panel" id="catalog"><div class="section-head"><div><h2>Recording catalog</h2><p>Search public listings and inspect the evidence behind each match.</p></div><div class="export-actions"><a href="field-inventory.csv" download>Field inventory</a><button id="export" type="button">Export results</button></div></div>
+<div class="filters"><label>Search<input id="search" type="search" placeholder="Title, event, or source"></label><label>Medium<select id="medium"><option value="">All media</option><option>Audio</option><option>Video</option></select></label><label>Collection<select id="collection"><option value="">All collections</option></select></label><label>Field status<select id="status"><option value="">All statuses</option><option value="Have">Matched</option><option>Review</option><option>No match</option><option>Missing</option></select></label><label>Transcript<select id="transcript"><option value="">All statuses</option><option value="Have">Matched</option><option>Review</option><option>No match</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>Recording</th><th>Collection</th><th>Field</th><th>Transcript</th></tr></thead><tbody id="rows"></tbody></table></div><div class="pagination"><span id="page-label" aria-live="polite"></span><div><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></div></div></section>
+<section class="panel" id="sources"><div class="section-head"><div><h2>Source coverage</h2><p>Public listings can overlap. The totals cover indexed listings and may include alternate uploads of the same recording.</p></div></div><div class="scroll"><table><thead><tr><th>Source</th><th>Listings</th><th>Scan status</th></tr></thead><tbody id="source-rows"></tbody></table></div></section>
+<p class="footnote">“No match” means the current checks found no match. A confirmed gap is marked “Missing.” Upload dates are displayed as publication dates.</p>
+</main></body></html>
