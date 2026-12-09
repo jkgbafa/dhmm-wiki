@@ -10,7 +10,7 @@ def collect(job):
     index,url=job
     try:
         results=subprocess.run([YTDLP,'--flat-playlist','--dump-single-json','--socket-timeout','8','--extractor-retries','1',url+'/streams'],capture_output=True,text=True,timeout=75)
-        data=json.loads(results.stdout)
+        data=json.loads(results.stdout) or {}
         entries=[{k:e[k] for k in ('id','title','url','webpage_url','duration','upload_date') if k in e} for e in data.get('entries',[]) if e]
     except (ValueError,TypeError,subprocess.TimeoutExpired):
         entries=[]
